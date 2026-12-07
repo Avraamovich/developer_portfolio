@@ -1,3 +1,4 @@
+import { AppLayout } from "./components/AppLayout/AppLayout"
 
 
 
@@ -5,7 +6,7 @@ function App() {
   
   return (
     <>
-      <h1>Welcome to my portfolio!</h1>
+      <AppLayout />
     </>
   )
 }
