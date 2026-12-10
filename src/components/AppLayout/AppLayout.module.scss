@@ -1,0 +1,29 @@
+.appLayout {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    grid-template-rows: 64px minmax(0, 1fr);
+    grid-template-areas:
+        "sidebar header"
+        "sidebar main";
+    gap: 5px;
+    min-height: 100vh;
+}
+
+.sidebar{
+    grid-area: sidebar;
+    background-color: #1E293B;
+    border-radius: 5px;
+}
+
+.header{
+    grid-area: header;
+    background-color: #1E293B;
+    border-radius: 5px;
+}
+
+.main{
+    grid-area: main;
+    background-color: #1E293B;
+    border-radius: 5px; 
+}
+
