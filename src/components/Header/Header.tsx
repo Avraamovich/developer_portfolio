@@ -7,9 +7,8 @@ type HeaderProps = {
 
 export const Header = ({ className }: HeaderProps) => {
     return (
-        <header className={`${s.header} ${className || ''}`}>
+        <header className={`${s.header} ${className}`}>
             <h1>My Portfolio</h1>
-
         </header>
     )
 }
