@@ -10,7 +10,7 @@
         "main";
 
 
-        gap: 15px;
+        gap: 7px;
         min-height: 100vh;
         min-height: 100dvh; 
 
@@ -28,6 +28,8 @@
     grid-area: header;
     background-color: #1666e6;
     border-radius: 5px;
+    min-width: 0;
+    overflow-wrap: break-word;
 
 }
 
@@ -42,6 +44,8 @@
     grid-area: main;
     background-color: #8008b8;
     border-radius: 5px;
+    min-width: 0;
+    overflow-wrap: break-word;
 
 }
 

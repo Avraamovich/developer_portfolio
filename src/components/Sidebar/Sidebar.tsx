@@ -6,7 +6,7 @@ type SidebarProps = {
 
 export const Sidebar = ({ className }: SidebarProps) => {
     return (
-        <aside className={`${s.sidebar} ${className}`}>
+        <aside className={`${s.sidebar ? s.sidebar : ""} ${className ? className : ""}`}>
            This is the sidebar.
         </aside>
     )

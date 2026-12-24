@@ -3,12 +3,17 @@ import { MainContent } from "../MainContent/MainContent"
 import { Sidebar } from "../Sidebar/Sidebar"
 import s from "./AppLayout.module.scss"
 
-export const AppLayout = () => {
+type AppLayoutProps = {
+    className?: string
+}
+
+
+export const AppLayout = ({ className }: AppLayoutProps) => {
     return (
-        <div className={s.appLayout}>
-            <Sidebar className={s.sidebar} />
-            <Header className={s.header} />
-            <MainContent className={s.main} />
+        <div className={`${s.appLayout ? s.appLayout : ""} ${className ? className : ""}`}>
+            <Sidebar className={`${s.sidebar ? s.sidebar : ""} ${className ? className : ""}`} />
+            <Header className={`${s.header ? s.header : ""} ${className ? className : ""}`} />
+            <MainContent className={`${s.main ? s.main : ""} ${className ? className : ""}`} />
         </div>
     )
 }
